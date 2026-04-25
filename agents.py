@@ -3,6 +3,7 @@ from langchain_core.messages import HumanMessage
 from database import get_db_schema, execute_query
 import json
 from dotenv import load_dotenv
+import os
 load_dotenv()
 
 def get_llm():
