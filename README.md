@@ -1,16 +1,20 @@
 ....AXS Natural Language Query System....
+
 A multi-agent AI system that converts natural language questions into SQL queries and returns human-readable answers from a PostgreSQL database.
 
 ....Architecture....
+
 Question → Schema Agent → SQL Generator → Retriever → Synthesizer → Answer
 
 ....Agents....
+
 - *Schema Agent* — Identifies relevant tables and columns for the question
 - *SQL Generator Agent* — Generates valid PostgreSQL SQL query using Groq LLM
 - *Retriever Agent* — Executes query on PostgreSQL and returns raw results
 - *Synthesizer Agent* — Converts raw results to natural language answer
 
 ....Tech Stack....
+
 - FastAPI — REST API and Web Interface
 - LangGraph — Multi-agent orchestration
 - LangChain + Groq LLM — AI powered agents
@@ -19,6 +23,7 @@ Question → Schema Agent → SQL Generator → Retriever → Synthesizer → An
 - Python 3.11
 
 ....Setup Instructions....
+
 1. Install dependencies
 pip install -r requirements.txt
 
@@ -40,6 +45,7 @@ python main.py
 http://localhost:8000
 
 ....Sample Questions to Try....
+
 - How many customers do we have?
 - What were total sales in 2023?
 - Which employee has the highest salary?
@@ -50,11 +56,13 @@ http://localhost:8000
 - How many sales happened in Q1 2023?
 
 ....API Endpoint....
+
 POST /ask
 Input: question (string)
 Output: answer, sql_query used, result rows
 
 ....API Examples....
+
 *Request:*
 POST http://localhost:8000/ask
 Content-Type: application/json
