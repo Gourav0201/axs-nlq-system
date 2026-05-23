@@ -1,4 +1,4 @@
-....AXS Natural Language Query System....
+AXS Natural Language Query System----------------
 
 A multi-agent AI system that converts natural language questions into SQL queries and returns human-readable answers from a PostgreSQL database.
 
